@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: drishti-backend
+    runtime: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: DEMO_TIME_SCALE
+        value: "0.2"
+      - key: DEMO_DATA
+        value: "true"
+      - key: HMAC_SECRET
+        value: "godavari-2027-hmac"
+      - key: JWT_SECRET
+        generateValue: true
+
+  - type: web
+    name: drishti-control-panel
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm run start -- -p $PORT
+    envVars:
+      - key: BACKEND_INTERNAL_URL
+        fromService:
+          type: web
+          name: drishti-backend
+          property: hostport
+
+  - type: web
+    name: drishti-user-website
+    runtime: node
+    rootDir: static_page
+    buildCommand: npm install && npm run build
+    startCommand: npm run start -- -p $PORT
+    envVars:
+      - key: HMAC_SECRET
+        value: "godavari-2027-hmac"
+      - key: MAIN_PANEL_BASE_URL
+        fromService:
+          type: web
+          name: drishti-backend
+          property: hostport

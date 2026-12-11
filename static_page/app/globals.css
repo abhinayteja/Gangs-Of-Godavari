@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --river-water: #2F6B6B;
+  --river-water-hover: #264F4F;
+  --dawn-mist: #F5F1E8;
+  --sandstone-ghat: #C4A484;
+  --temple-stone: #E8DDD0;
+  --temple-border: #D4C5B3;
+  --forest-green: #3A6B4A;
+  --forest-dark: #3A4A3A;
+  --terracotta: #B87A4A;
+  --earth-red: #8B3A3A;
+  --ink-text: #23241F;
+  --accent-gold: #D4A76A;
+}
+
+html {
+  background-color: var(--dawn-mist);
+  color: var(--ink-text);
+  scroll-behavior: smooth;
+}
+
+/* Big Button Mode for 60+ elderly & low-vision pilgrims (Phase 5) */
+html[data-big-button="true"] {
+  font-size: 20px;
+}
+
+html[data-big-button="true"] button,
+html[data-big-button="true"] a.btn-primary,
+html[data-big-button="true"] a.btn-secondary,
+html[data-big-button="true"] input,
+html[data-big-button="true"] select {
+  min-height: 58px;
+  font-size: 1.05rem;
+}
+
+body {
+  color: var(--ink-text);
+  background-color: var(--dawn-mist);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+/* Accessible focus ring (modern-web-guidance) */
+:where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid #2F6B6B;
+  outline-offset: 2px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Solid natural surfaces — strictly no AI neon gradients */
+.card-stone {
+  background-color: #E8DDD0;
+  border: 1px solid #D4C5B3;
+  box-shadow: 0 1px 3px rgba(35, 36, 31, 0.08);
+}
+
+.btn-river {
+  background-color: #2F6B6B;
+  color: #FFFFFF;
+  min-height: 48px;
+  transition: background-color 150ms ease;
+}
+
+.btn-river:hover {
+  background-color: #264F4F;
+}
+
+.btn-sandstone {
+  background-color: #C4A484;
+  color: #23241F;
+  min-height: 48px;
+  transition: background-color 150ms ease;
+}
+
+.btn-sandstone:hover {
+  background-color: #B49270;
+}
+
+@keyframes pulse-natural {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+.dot-iccc-live {
+  animation: pulse-natural 2s ease-in-out infinite;
+}

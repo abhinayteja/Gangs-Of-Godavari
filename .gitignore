@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Databases & Runtime
+data/audit.db
+*.db
+*.sqlite
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+static_page/node_modules/
+static_page/.next/
+static_page/out/
+
+# Env & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
+

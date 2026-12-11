@@ -1,0 +1,8 @@
+# 6-Minute Live Demo Script (`DEMO_TIME_SCALE=0.2`)
+
+1. **Normal Baseline (0:00–0:45)**: Show Central Command (`http://localhost:3000`), point out the amber glowing `DEMO DATA` banner, brighter cyan `#00FFFF` Godavari river in the 3D City Twin, provisional dashed boundaries (`verified:false`), and the 4-stage closed loop (`DETECT -> DECIDE -> DISPATCH -> VERIFY`).
+2. **Trigger Crowd Build (0:45–1:45)**: Click **Crowd Build (50→90%)**. Show hysteresis preventing premature flicker, then `DETECT` firing with reasons (`load_pct 90%`, `flow_speed 0.1`, `inflow rising`).
+3. **Pre-Flight & Approval (1:45–2:45)**: Inspect the 5-Point Pre-Flight Checklist (`DIVERT_GHAT4`, Officer selected, Exits OPEN). Note `"AI recommends. A human approves."` Click **Test Exit Guard** to show `"close exit 2"` rejected and audited, then click **Approve & Dispatch**.
+4. **Parallel Dispatch & Field App (2:45–4:00)**: Show 3 parallel orders + Signboard (`/signboard/ghat3`) updating + PA Console (`/announcer`) playing Telugu `te-IN` speech preview. On Field App (`/field`), tap **ACKNOWLEDGE** then **ENTRY METERED** (observe it was disabled until ACK). Show loop reach `VERIFYING` -> `CLOSED`.
+5. **Failure & Escalation Drills (4:00–5:15)**: Trigger **Officer Busy Chain** / **Fail: Officer** to show red escalation to Zone Inspector; trigger **Fail: Network** to show Cached Mode & offline Field queue; trigger **Fail: Camera** and submit Manual Count.
+6. **Public Portal & Limitations (5:15–6:00)**: Open `http://localhost:8080` showing Telugu-default pilgrim updates and Audit Table. Close by highlighting `docs/limitations.md`.

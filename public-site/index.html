@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="te">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRISHTI — గోదావరి పుష్కరాలు 2027 ప్రజా పోర్టల్ (DEMO DATA)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #FFFBF0;
+      --ink: #1A1A1E;
+      --terracotta: #E85D3F;
+      --sage: #2D6A4F;
+      --marigold: #FFB703;
+      --sand: #F2E8CF;
+      --stone: #9B8E83;
+      --alert: #D90429;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      min-height: 100dvh;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+    }
+
+    .demo-banner {
+      background: var(--marigold);
+      border-bottom: 1px solid #E09F00;
+      color: var(--ink);
+      text-align: center;
+      padding: 8px 12px;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--sand);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      font-size: 12px;
+      color: var(--stone);
+      margin-top: 2px;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      gap: 4px;
+      background: #fff;
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--sand);
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .lang-btn.active {
+      background: var(--terracotta);
+      color: #fff;
+    }
+
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 14px 0;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: #fff;
+      border: 1px solid var(--sand);
+      font-size: 13px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .cached-pill {
+      color: var(--terracotta);
+      font-weight: 600;
+      display: none;
+    }
+
+    .alerts-box {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .alert-card {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: #FFF7DF;
+      border: 1px solid var(--marigold);
+    }
+
+    .alert-card.critical {
+      background: #FFF1F3;
+      border-color: var(--alert);
+      color: var(--alert);
+    }
+
+    .ghat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--sand);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .GREEN {
+      background: var(--sage);
+    }
+
+    .WATCH {
+      background: var(--marigold);
+      color: var(--ink);
+    }
+
+    .ORANGE {
+      background: var(--terracotta);
+    }
+
+    .RED {
+      background: var(--alert);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .pictogram {
+      font-size: 18px;
+      margin-right: 6px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--stone);
+      margin-top: 28px;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="demo-banner" id="demo-banner">
+    DEMO DATA — SIMULATION ONLY — NOT FOR REAL EMERGENCY USE
+  </div>
+  <div class="container">
+    <header>
+      <div>
+        <h1 id="page-title">DRISHTI — గోదావరి పుష్కరాలు 2027 ఘాట్ స్థితి</h1>
+        <div class="subtitle" id="page-sub">ప్రతి 5 సెకన్లకు నవీకరించబడుతుంది (Demo) · 20s prod</div>
+      </div>
+      <div class="lang-group">
+        <button class="lang-btn active" data-lang="te">తెలుగు</button>
+        <button class="lang-btn" data-lang="en">English</button>
+        <button class="lang-btn" data-lang="hi">हिंदी</button>
+      </div>
+    </header>
+
+    <div class="status-strip">
+      <span id="updated-at">Updated: --</span>
+      <span class="cached-pill" id="cached-pill">Last known status</span>
+    </div>
+
+    <section class="alerts-box" id="alerts-box"></section>
+    <section class="ghat-grid" id="ghat-grid"></section>
+
+    <section class="info-grid">
+      <div class="card">
+        <h3 style="margin-top:0;font-size:22px;color:var(--terracotta)" id="emerg-title">అత్యవసర సంప్రదింపులు
+          (Emergency)</h3>
+        <p><span class="pictogram">🚨</span> Police / Command: <strong>112</strong></p>
+        <p><span class="pictogram">🚑</span> 108 Ambulance: <strong>108</strong></p>
+        <p><span class="pictogram">🚤</span> River Rescue (NDRF): <strong>1070</strong></p>
+        <p><span class="pictogram">👪</span> Lost &amp; Found Desk: <strong>Gate 3A Help Booth</strong></p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;font-size:22px;color:var(--sage)" id="med-title">వైద్య కేంద్రాలు &amp; సౌకర్యాలు
+          (Medical &amp; Water)</h3>
+        <p><span class="pictogram">🏥</span> Govt General Hospital (2.4 km) — 24x7 Trauma</p>
+        <p><span class="pictogram">🩹</span> Pushkar Bund Field Hospital (0.4 km)</p>
+        <p><span class="pictogram">💧</span> Free Drinking Water &amp; ORS at all Ghat Tents</p>
+        <p><span class="pictogram">♿</span> Priority Accessibility Lanes at Ghat 4 &amp; 5</p>
+      </div>
+    </section>
+
+    <footer>
+      DRISHTI Public Information Gateway · Whitelisted Non-Sensitive Telemetry · DEMO DATA
+    </footer>
+  </div>
+  <script src="./app.js"></script>
+</body>
+
+</html>

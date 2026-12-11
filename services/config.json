@@ -1,0 +1,15 @@
+{
+  "demo_data": true,
+  "zone_id": "entry_staircase",
+  "area_m2": 400.0,
+  "capacity": 1600,
+  "initial_occupancy": 640,
+  "dense_threshold": 120,
+  "hysteresis_s": 20.0,
+  "zone_polygon": [[80, 120], [560, 120], [600, 440], [40, 440]],
+  "counting_line": [[60, 280], [580, 280]],
+  "homography": {
+    "image_points": [[80, 120], [560, 120], [600, 440], [40, 440]],
+    "ground_points_m": [[0.0, 0.0], [20.0, 0.0], [20.0, 20.0], [0.0, 20.0]]
+  }
+}

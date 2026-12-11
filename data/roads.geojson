@@ -1,0 +1,76 @@
+{
+  "type": "FeatureCollection",
+  "demo_data": true,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "road_pushkar_approach",
+        "name": "Pushkar Ghat Approach Rd",
+        "ghat_id": "ghat3",
+        "kind": "approach",
+        "verified": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.7810, 17.0040], [81.7775, 17.0033], [81.7745, 17.0028]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "road_gouthami_bypass",
+        "name": "Gouthami Diversion Corridor",
+        "ghat_id": "ghat4",
+        "kind": "corridor",
+        "verified": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.7745, 17.0028], [81.7795, 17.0005], [81.7764, 16.9982]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "road_markandeya_link",
+        "name": "Markandeya Ring Road",
+        "ghat_id": "ghat5",
+        "kind": "arterial",
+        "verified": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.7764, 16.9982], [81.7820, 16.9960], [81.7785, 16.9935]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "bridge_havelock",
+        "name": "Havelock Bridge (1897)",
+        "ghat_id": "ghat3",
+        "kind": "bridge",
+        "verified": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.7580, 16.9980], [81.7735, 17.0012]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "bridge_arch",
+        "name": "Godavari New Arch Bridge",
+        "ghat_id": "ghat4",
+        "kind": "bridge",
+        "verified": false
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[81.7595, 16.9910], [81.7760, 16.9958]]
+      }
+    }
+  ]
+}

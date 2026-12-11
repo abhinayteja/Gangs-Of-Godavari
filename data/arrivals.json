@@ -1,0 +1,9 @@
+{
+  "demo_data": true,
+  "waves": [
+    { "time": "05:30", "source": "Rajahmundry Railway Station", "mode": "TRAIN", "estimated_pilgrims": 4200, "target_ghat": "ghat3" },
+    { "time": "06:15", "source": "Kovvur APSRTC Special", "mode": "BUS", "estimated_pilgrims": 1800, "target_ghat": "ghat4" },
+    { "time": "07:00", "source": "Godavari Express Wave", "mode": "TRAIN", "estimated_pilgrims": 5100, "target_ghat": "ghat3" },
+    { "time": "08:00", "source": "Kakinada Ring Shuttle", "mode": "BUS", "estimated_pilgrims": 2400, "target_ghat": "ghat5" }
+  ]
+}

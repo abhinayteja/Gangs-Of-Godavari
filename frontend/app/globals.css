@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: #FFFBF0;
+  --ink: #1A1A1E;
+  --terracotta: #E85D3F;
+  --sage: #2D6A4F;
+  --marigold: #FFB703;
+  --sand: #F2E8CF;
+  --stone: #9B8E83;
+  --alert: #D90429;
+}
+
+html,
+body {
+  background-color: #FFFBF0;
+  color: #1A1A1E;
+  min-block-size: 100dvh;
+  overflow-x: hidden;
+  font-feature-settings: "tnum" 1;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+.ops-card {
+  background-color: #FFFFFF;
+  border: 1px solid #F2E8CF;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.ops-subcard {
+  background-color: #FFFBF0;
+  border: 1px solid #F2E8CF;
+  border-radius: 10px;
+}
+
+.ops-scroll {
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+}
+
+.ops-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ops-scroll::-webkit-scrollbar-track {
+  background: #FFFBF0;
+}
+
+.ops-scroll::-webkit-scrollbar-thumb {
+  background: #D8CCA8;
+  border-radius: 9999px;
+}
+
+/* Simple flat Saffron DEMO DATA banner */
+.demo-banner-saffron {
+  background-color: #FFB703;
+  color: #1A1A1E;
+  border-bottom: 1px solid #E09F00;
+}
+
+/* Soft teal Godavari river (3px solid, no glow) */
+.godavari-river {
+  stroke: #2D6A4F;
+  stroke-width: 3px;
+  stroke-linecap: round;
+  fill: none;
+}
+
+/* Clean Light Leaflet overrides */
+.leaflet-container {
+  background: #F6F1E2 !important;
+  font-family: inherit;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #FFFFFF !important;
+  color: #1A1A1E !important;
+  border: 1px solid #F2E8CF;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}

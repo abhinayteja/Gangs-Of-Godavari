@@ -1,0 +1,37 @@
+{
+  "demo_data": true,
+  "templates": [
+    {
+      "id": "tpl_divert_ghat4",
+      "label": "Divert Ghat 3 -> Ghat 4 (300m North)",
+      "severity": "normal",
+      "en": "Ghat 3 is full. Please walk 300 m north to Ghat 4. Keep exits clear.",
+      "te": "ఘాట్ 3 నిండిపోయింది. దయచేసి 300 మీటర్లు ఉత్తరాన ఉన్న ఘాట్ 4 కు వెళ్లండి. ఎగ్జిట్ మార్గాలను ఖాళీగా ఉంచండి.",
+      "hi": "घाट 3 भरा है। कृपया 300 मीटर उत्तर दिशा में घाट 4 पर जाएं। निकास मार्ग खुले रखें।"
+    },
+    {
+      "id": "tpl_divert_ghat5",
+      "label": "Divert Ghat 3 -> Ghat 5 (Buffer Open)",
+      "severity": "advisory",
+      "en": "Ghat 3 and 4 are busy. Follow green signs to Ghat 5 for faster darshan.",
+      "te": "ఘాట్ 3 మరియు 4 రద్దీగా ఉన్నాయి. త్వరిత స్నానం కోసం ఆకుపచ్చ సంకేతాలను అనుసరించి ఘాట్ 5 కు వెళ్లండి.",
+      "hi": "घाट 3 और 4 व्यस्त हैं। शीघ्र स्नान के लिए हरे संकेतों का पालन कर घाट 5 पर जाएं।"
+    },
+    {
+      "id": "tpl_heat_hydration",
+      "label": "Hydration & Shade Advisory",
+      "severity": "advisory",
+      "en": "High afternoon heat. Free drinking water and ORS available at all ghat tents.",
+      "te": "మధ్యాహ్నం ఎండ తీవ్రంగా ఉంది. అన్ని ఘాట్ టెంట్ల వద్ద ఉచిత త్రాగునీరు మరియు ORS అందుబాటులో ఉన్నాయి.",
+      "hi": "दोपहर में तेज गर्मी है। सभी घाट शिविरों में निःशुल्क पेयजल और ओआरएस उपलब्ध हैं।"
+    },
+    {
+      "id": "tpl_ambulance_corridor",
+      "label": "Medical Corridor Clear (Critical)",
+      "severity": "critical",
+      "en": "Please step aside to keep the east emergency lane clear for ambulance passage.",
+      "te": "అంబులెన్స్ వెళ్లేందుకు తూర్పు అత్యవసర లేన్‌ను ఖాళీగా ఉంచడానికి దయచేసి పక్కకు జరగండి.",
+      "hi": "एम्बुलेंस के गुजरने के लिए कृपया पूर्वी आपातकालीन लेन खाली रखने हेतु किनारे हटें।"
+    }
+  ]
+}

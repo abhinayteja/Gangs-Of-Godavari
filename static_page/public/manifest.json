@@ -1,0 +1,17 @@
+{
+  "name": "Pushkara Darshan — VIP Portal",
+  "short_name": "Pushkara VIP",
+  "description": "Godavari Pushkaralu VIP Darshan Booking & Live ICCC Central Command Portal",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F1E8",
+  "theme_color": "#2F6B6B",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

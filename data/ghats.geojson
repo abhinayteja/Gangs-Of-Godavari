@@ -1,0 +1,66 @@
+{
+  "type": "FeatureCollection",
+  "demo_data": true,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ghat_id": "ghat1",
+        "name_en": "Kotilingala Ghat (Ghat 1)",
+        "name_te": "కోటిలింగాల ఘాట్ (ఘాట్ 1)",
+        "name_hi": "कोटिलिंगाला घाट (घाट 1)",
+        "capacity": 3500,
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7712, 17.0115] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ghat_id": "ghat2",
+        "name_en": "Saraswati Ghat (Ghat 2)",
+        "name_te": "సరస్వతి ఘాట్ (ఘాట్ 2)",
+        "name_hi": "सरस्वती घाट (घाट 2)",
+        "capacity": 3000,
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7728, 17.0074] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ghat_id": "ghat3",
+        "name_en": "Pushkar Ghat (Ghat 3)",
+        "name_te": "పుష్కర ఘాట్ (ఘాట్ 3)",
+        "name_hi": "पुष्कर घाट (घाट 3)",
+        "capacity": 4000,
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7745, 17.0028] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ghat_id": "ghat4",
+        "name_en": "Gouthami Ghat (Ghat 4)",
+        "name_te": "గౌతమి ఘాట్ (ఘాట్ 4)",
+        "name_hi": "गौतमी घाट (घाट 4)",
+        "capacity": 4500,
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7764, 16.9982] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "ghat_id": "ghat5",
+        "name_en": "Markandeya Ghat (Ghat 5)",
+        "name_te": "మార్కండేయ ఘాట్ (ఘాట్ 5)",
+        "name_hi": "मार्कंडेय घाट (घाट 5)",
+        "capacity": 5000,
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7785, 16.9935] }
+    }
+  ]
+}

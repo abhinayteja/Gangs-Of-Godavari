@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "demo_data": true,
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "hosp_ggh",
+        "kind": "hospital",
+        "name": "Govt General Hospital Rajahmundry",
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7875, 17.0052] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rescue_bund",
+        "kind": "rescue_station",
+        "name": "River Rescue Station (Bund)",
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7705, 16.9990] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "holding_pushkar",
+        "kind": "holding_area",
+        "name": "Pushkar Shuttle Holding Bay",
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7835, 17.0018] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "med_ghat3",
+        "kind": "medical_post",
+        "name": "Pushkar First Aid & ORS Tent",
+        "verified": false
+      },
+      "geometry": { "type": "Point", "coordinates": [81.7754, 17.0031] }
+    }
+  ]
+}
